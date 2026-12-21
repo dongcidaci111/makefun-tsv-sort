@@ -1,0 +1,1 @@
+f=require('fs'),[i]=f.globSync('/input/*'),g=s=>s.split('	')[1].replace(/\d+/g,m=>1000+(t=BigInt(m)+'').length+t),a=(''+f.readFileSync(i)).split('\n');a.pop();f.writeFileSync(i.replace(/in/g,'out'),a.sort((x,y)=>g(x)<g(y)?-1:g(x)>g(y)).join('\n')+'\n')
